@@ -1,0 +1,936 @@
+{
+  "schema": "assetforge-library-snapshot/1",
+  "snapshotId": "snap-20261228151545-c0ae5058",
+  "libraryName": "library",
+  "createdAt": "2026-12-28T15:15:45.294Z",
+  "createdBy": "Administrator",
+  "chunkSize": 67108864,
+  "totalBytes": 590656192,
+  "files": [
+    {
+      "path": ".assetforge/index.db",
+      "size": 651264,
+      "offset": 0,
+      "sha256": "cfc4be47891fbed048f958a28f25360e3abd3ba3e481aaf7c4e4907e0ede4541"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_2565af38b45b3d12a47f/AO.png",
+      "size": 8909168,
+      "offset": 651264,
+      "sha256": "b7e404cdd88b30d1c2ab4a5377a3190a4e853288653b2c9713a8885cddf62e8f"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_2565af38b45b3d12a47f/BaseColor.png",
+      "size": 34104803,
+      "offset": 9560432,
+      "sha256": "52a8a22eea170bb15716dd7d792a2e7d1978c2feae6e601393455a4c075af323"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_2565af38b45b3d12a47f/Height.png",
+      "size": 4804085,
+      "offset": 43665235,
+      "sha256": "f4885f74d22db31a1fd816a59558189edfd4d9007a102dcc0bb5dc09e233c4ff"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_2565af38b45b3d12a47f/Metallic.png",
+      "size": 73391,
+      "offset": 48469320,
+      "sha256": "a2c047eab8af307a6fa78304fcd00f45159e8524b3af0690fcc7148e61c9758c"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_2565af38b45b3d12a47f/Normal.png",
+      "size": 43714643,
+      "offset": 48542711,
+      "sha256": "675074df195b54652791384cad5d9afeb2c982ccbf169628100de93c167aa831"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_2565af38b45b3d12a47f/Roughness.png",
+      "size": 11063658,
+      "offset": 92257354,
+      "sha256": "ee6d1d57cf778cccd18be975488f2ad6a0f889efe40365a46da2fd3b1e053b2f"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_2565af38b45b3d12a47f/meta.json",
+      "size": 831,
+      "offset": 103321012,
+      "sha256": "b342a94a265d68f225159e234897271701f0a38c7c0558f16ffa89a342eae6a3"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_314c7dd49b6a732efe77/AO.png",
+      "size": 7648485,
+      "offset": 103321843,
+      "sha256": "1ba0a456d6463969a00de8edef434abcc048d36627a22a3aeba0f9c77d0ebf21"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_314c7dd49b6a732efe77/BaseColor.png",
+      "size": 32299656,
+      "offset": 110970328,
+      "sha256": "4d12da762dd6327cc0d91dc19b53e5d5a2b912079f6bcac5bc40fe6749f7b8cc"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_314c7dd49b6a732efe77/Height.png",
+      "size": 4405585,
+      "offset": 143269984,
+      "sha256": "819644896ed3f134541c167ba17066d34f2b9fc8a6915f47e906ae24994a2f5f"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_314c7dd49b6a732efe77/Metallic.png",
+      "size": 73391,
+      "offset": 147675569,
+      "sha256": "a2c047eab8af307a6fa78304fcd00f45159e8524b3af0690fcc7148e61c9758c"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_314c7dd49b6a732efe77/Normal.png",
+      "size": 40224495,
+      "offset": 147748960,
+      "sha256": "c10bae4a7d9189d0474f7060ea64f288be8f95a84f2d1e52df816307f04138af"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_314c7dd49b6a732efe77/Roughness.png",
+      "size": 10412759,
+      "offset": 187973455,
+      "sha256": "16d04509a0ef00ea13bc14352775b5f2116aa688ef4fdf459cb1ad656064c76d"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_314c7dd49b6a732efe77/meta.json",
+      "size": 831,
+      "offset": 198386214,
+      "sha256": "6335074b53bbf4869bed0f3e6397c400b7c715cf8e119561d62ace5c8cf47369"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_86da76b60b3f1a3dda67/AO.png",
+      "size": 7581534,
+      "offset": 198387045,
+      "sha256": "4164d2076107d81481b7580aa05c1bc703b5e82af69dd48805941d69f682756a"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_86da76b60b3f1a3dda67/BaseColor.png",
+      "size": 35372536,
+      "offset": 205968579,
+      "sha256": "987d860b1dcd46a4b3fd18e4355734ce91ecc44a1164fc0f4d83d11dca63973b"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_86da76b60b3f1a3dda67/Height.png",
+      "size": 81728,
+      "offset": 241341115,
+      "sha256": "76653bb80d498545f9e43f70b196fb99a18026a67b1bb3834b8646f811f79ed8"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_86da76b60b3f1a3dda67/Metallic.png",
+      "size": 73391,
+      "offset": 241422843,
+      "sha256": "a2c047eab8af307a6fa78304fcd00f45159e8524b3af0690fcc7148e61c9758c"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_86da76b60b3f1a3dda67/Normal.png",
+      "size": 50768919,
+      "offset": 241496234,
+      "sha256": "76bd0dc314076094a5c0a049710b9d7557fc84d69b03eb98fa262967af86be49"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_86da76b60b3f1a3dda67/Roughness.png",
+      "size": 11694273,
+      "offset": 292265153,
+      "sha256": "1ebaa7113453eecb951f87e381fe3f02a35d668d502f15542f57e4f1714826c1"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_86da76b60b3f1a3dda67/meta.json",
+      "size": 831,
+      "offset": 303959426,
+      "sha256": "e9c8ee6253d4c41ee771a924ec8c04bbd20b9ae00c408cbdb25057e2fca59794"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_a30bf2adf7164611a7b7/AO.png",
+      "size": 8996433,
+      "offset": 303960257,
+      "sha256": "817e1db54ef4643a0cb308ae828eb60b2295a700dfa694393305164eaef2c48e"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_a30bf2adf7164611a7b7/BaseColor.png",
+      "size": 34189308,
+      "offset": 312956690,
+      "sha256": "e371268af115ea9652841b663f48bca6f7c1ed5bdc0b4ffe82912665d7d2f591"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_a30bf2adf7164611a7b7/Height.png",
+      "size": 4782232,
+      "offset": 347145998,
+      "sha256": "c44495fcbdac268fa45e517466db6e0cb3a2476113e195f52722a8f8ad1b3a8d"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_a30bf2adf7164611a7b7/Metallic.png",
+      "size": 73391,
+      "offset": 351928230,
+      "sha256": "a2c047eab8af307a6fa78304fcd00f45159e8524b3af0690fcc7148e61c9758c"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_a30bf2adf7164611a7b7/Normal.png",
+      "size": 43644713,
+      "offset": 352001621,
+      "sha256": "4cc589b3b75748a7e374c64e88a1d44b0a5c47edc761f0e4088ca44efa85b13a"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_a30bf2adf7164611a7b7/Roughness.png",
+      "size": 11031017,
+      "offset": 395646334,
+      "sha256": "dde55435687889c0903bc5705a1ee720de6d6b788bc7dfe228f3f9c795a6f016"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_a30bf2adf7164611a7b7/meta.json",
+      "size": 831,
+      "offset": 406677351,
+      "sha256": "bf6e498bcef5cd784641ccb380ba8a756e42066d79ff7927e1d5b38eefdbad09"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_bbefefe584de577f7cf9/AO.png",
+      "size": 8313543,
+      "offset": 406678182,
+      "sha256": "d758d40753e82c79397073e67bbe71bde69add52e64370442d3cadc305ad19c6"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_bbefefe584de577f7cf9/BaseColor.png",
+      "size": 32966698,
+      "offset": 414991725,
+      "sha256": "3f6eeaa9b2e1312681624b43d739e97b46764b4e47d3235930b327f1d4281347"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_bbefefe584de577f7cf9/Height.png",
+      "size": 4680434,
+      "offset": 447958423,
+      "sha256": "11a534e3ad0dcd7ce96fedfceed9f3f0965305db43900dc71cab630f7b854409"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_bbefefe584de577f7cf9/Metallic.png",
+      "size": 73391,
+      "offset": 452638857,
+      "sha256": "a2c047eab8af307a6fa78304fcd00f45159e8524b3af0690fcc7148e61c9758c"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_bbefefe584de577f7cf9/Normal.png",
+      "size": 42475759,
+      "offset": 452712248,
+      "sha256": "a3204583175f75390bc1326893042a962d3a91b4b03109dc3b356e1de9f1ccc0"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_bbefefe584de577f7cf9/Roughness.png",
+      "size": 10994905,
+      "offset": 495188007,
+      "sha256": "52593609e848e53577e9fbbd54c031d0641120ec0c452bdff3c48499acd1c3cd"
+    },
+    {
+      "path": ".assetforge/model-materials/mm_bbefefe584de577f7cf9/meta.json",
+      "size": 831,
+      "offset": 506182912,
+      "sha256": "44f1943d4879742c186e4510632baaaa639a33f98c02c717ea221a9fbb9f51de"
+    },
+    {
+      "path": ".assetforge/thumbs/12080-e1cb22da886e48c9.webp",
+      "size": 18236,
+      "offset": 506183743,
+      "sha256": "4705a08e41ec382d35a6f9a50c8ade60a6ea4932610c46ddd4713922e92c725b"
+    },
+    {
+      "path": ".assetforge/thumbs/12081-80d9e4be4f6a32a4.webp",
+      "size": 15152,
+      "offset": 506201979,
+      "sha256": "a82954a4bd080c7f117503e3e7269d69826a53ed9d5592ff91f72e9e86fc9ab6"
+    },
+    {
+      "path": ".assetforge/thumbs/12082-07ea6ece5ec24503.webp",
+      "size": 12138,
+      "offset": 506217131,
+      "sha256": "73c5be08a65e51ea858390519129fb3df18c6e9a06e4ddf2ad8a730612808e33"
+    },
+    {
+      "path": ".assetforge/thumbs/12083-41716f6bbb53d74d.webp",
+      "size": 15196,
+      "offset": 506229269,
+      "sha256": "dd488cd9a9ca1126305d4c390dd2c939e6393146ab9c9d1043792de8d4f7cdf2"
+    },
+    {
+      "path": ".assetforge/thumbs/12084-a80ce2e55c75cd6c.webp",
+      "size": 12360,
+      "offset": 506244465,
+      "sha256": "d3a70442df50cd63e568505289e4558cdefcfc36d1ae9cc567e9e0370322e355"
+    },
+    {
+      "path": ".assetforge/thumbs/12085-19f71a1f9b3fc7f0.webp",
+      "size": 14272,
+      "offset": 506256825,
+      "sha256": "b6e424928a04df5629a95aac5819322008d2edabebb45919e112976ffd198369"
+    },
+    {
+      "path": ".assetforge/thumbs/12086-8e1d118763760a99.webp",
+      "size": 15964,
+      "offset": 506271097,
+      "sha256": "5739bbff628332d08dbf7e2568898d528d19242e9a2e0739102b4a1c115722e6"
+    },
+    {
+      "path": ".assetforge/thumbs/12087-4ca263a50ba1c4a2.webp",
+      "size": 15622,
+      "offset": 506287061,
+      "sha256": "75bbdbb7c7b3fcc8ce2b6f5d01148138ed69458a6580eea841d5ab5f80d82775"
+    },
+    {
+      "path": ".assetforge/thumbs/12088-778944116b9c0012.webp",
+      "size": 11832,
+      "offset": 506302683,
+      "sha256": "e015689238ed01cc23b77037eb3c12522833f2b082b85e2b52755c72e090f03c"
+    },
+    {
+      "path": ".assetforge/thumbs/12089-184f7217cf166f0a.webp",
+      "size": 14544,
+      "offset": 506314515,
+      "sha256": "40ea7395535cdad4758524667b08ce11190ad5fca56161d9d329a83a66eac39d"
+    },
+    {
+      "path": ".assetforge/thumbs/12090-5cc5feedd5f46499.webp",
+      "size": 15236,
+      "offset": 506329059,
+      "sha256": "0896236941b16a6e3c1baa2ed2798d18ab5bc55ed0ac3e696a8ed726a7c0af5c"
+    },
+    {
+      "path": ".assetforge/thumbs/12091-b3bb33a91f48bfad.webp",
+      "size": 15812,
+      "offset": 506344295,
+      "sha256": "e134369504f6047dce7d8438b01cd44487c2272de2a57e8425917f30810d2331"
+    },
+    {
+      "path": ".assetforge/thumbs/12092-a1a023acb5bf61a3.webp",
+      "size": 13674,
+      "offset": 506360107,
+      "sha256": "5af2b7dbe2810d1d2b652c5c3c16005ac5a017006f34ef7a3ce5cb5ee16da24d"
+    },
+    {
+      "path": ".assetforge/thumbs/12093-ca0b4fabd1ed191d.webp",
+      "size": 15202,
+      "offset": 506373781,
+      "sha256": "c5d90642ed2460909bb8ac24eb06996f067b5d2fc5db6e3cd57b2f7b8f01370d"
+    },
+    {
+      "path": ".assetforge/thumbs/12094-2a09ed64ab668b8a.webp",
+      "size": 13302,
+      "offset": 506388983,
+      "sha256": "b8d1795d40fa360a2b2031e20d91e84bbf61bfff6b89d08aaadebec3762a66b1"
+    },
+    {
+      "path": ".assetforge/thumbs/12095-4944517a64cdd198.webp",
+      "size": 12966,
+      "offset": 506402285,
+      "sha256": "e07de9f7ff9b67adf039467929877e87b4a147a9a204b49c6d920b1eb4f9c035"
+    },
+    {
+      "path": ".assetforge/thumbs/12096-2007a0a82d6140ce.webp",
+      "size": 13474,
+      "offset": 506415251,
+      "sha256": "069a85992aeced91c84fc6e4d18e050f4ffb1223dcb4ea51979ab0cd561aa080"
+    },
+    {
+      "path": ".assetforge/thumbs/12097-444d7ec7094d49ab.webp",
+      "size": 13732,
+      "offset": 506428725,
+      "sha256": "a013a51b2c89c0ad374b2778eb748d3a0cffb569717d57497e2c2827be220894"
+    },
+    {
+      "path": ".assetforge/thumbs/12098-0adbe76157a5f6cc.webp",
+      "size": 14976,
+      "offset": 506442457,
+      "sha256": "ba2a514b572a86ad5bc8db4d25aa34058847652d8a047aacc4419cfabc5c53c3"
+    },
+    {
+      "path": ".assetforge/thumbs/12099-06dac31483e1314f.webp",
+      "size": 12212,
+      "offset": 506457433,
+      "sha256": "d648e6c88699fd95bd5501500a3f68611aefac536c571709f442e0b89fb72607"
+    },
+    {
+      "path": ".assetforge/thumbs/index.json",
+      "size": 5338,
+      "offset": 506469645,
+      "sha256": "e8abf7f87bdbce2373f4330f9fd72ab4a4b4110b9f4b8b6a2af65f3d4aba28ee"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_01/.assetforge-materials.json",
+      "size": 1047,
+      "offset": 506474983,
+      "sha256": "83101c85ab44c2365de240d9562cccf3adf03310ebadc7fb416712f738dc94ce"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_01/.assetforge-model.json",
+      "size": 1025,
+      "offset": 506476030,
+      "sha256": "2598bbba544b6eb994124f132308a75119c21555cd6c5418382aeefd82bbb50f"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_01/.assetforge-ue-import.json",
+      "size": 1033,
+      "offset": 506477055,
+      "sha256": "0096ca80cd96763f263f9c2d226d4f5b18049ef1ad8e848bd73f93d8f93b6dad"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_01/mesh.glb",
+      "size": 1511240,
+      "offset": 506478088,
+      "sha256": "e6b051c327c0ef8a56c8a1b2ce1a4de83e8ab96f4753018ee222b45f6e9ebdff"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_02/.assetforge-materials.json",
+      "size": 1047,
+      "offset": 507989328,
+      "sha256": "a1630ab768134521914b445b589790d5569d523df961bab55886c219a2a7e84a"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_02/.assetforge-model.json",
+      "size": 1025,
+      "offset": 507990375,
+      "sha256": "60fada4abecec01bca8fbdda951bb9bb2a1c727f1bb50163441c3ebad355b162"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_02/.assetforge-ue-import.json",
+      "size": 1033,
+      "offset": 507991400,
+      "sha256": "9c7130ef3ed803190dda5906ee8356325cc4166c454fec1135e15d3f27ffc0fc"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_02/mesh.glb",
+      "size": 1840024,
+      "offset": 507992433,
+      "sha256": "6f708af2243a788c8810ebe37eee0feb9ab3a86cfaddfa9687a7c0828fb3fcc7"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_03/.assetforge-materials.json",
+      "size": 1047,
+      "offset": 509832457,
+      "sha256": "2f39ab9513acced399909549f878c84ca86d381cb7499e2ec4a9fc04399256b8"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_03/.assetforge-model.json",
+      "size": 1025,
+      "offset": 509833504,
+      "sha256": "06e71cf2dca01247eabfde62820a9fb935bb867049a97c4938876bcac40538a9"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_03/.assetforge-ue-import.json",
+      "size": 1033,
+      "offset": 509834529,
+      "sha256": "bedb987f7687edb01787b88e99b547b1eeb0576f3f3c9e3cd9941685d4844c5f"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_03/mesh.glb",
+      "size": 1809428,
+      "offset": 509835562,
+      "sha256": "608f2fe3d53967ac6f91d7ec66b1d16a0c531970de7039153c72c6ca7c6e3f20"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_04/.assetforge-materials.json",
+      "size": 1047,
+      "offset": 511644990,
+      "sha256": "36ba8b4aabb5a59a429217f26b9284515ec7e9e9982fc5da764fc9e4f9481239"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_04/.assetforge-model.json",
+      "size": 1025,
+      "offset": 511646037,
+      "sha256": "9e8e44d3908848ea863346652014dab9b892fea3541cdce5adf90e5526ce3c41"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_04/.assetforge-ue-import.json",
+      "size": 1033,
+      "offset": 511647062,
+      "sha256": "16db869df9cd8a4fd86e125227b66b1ebf22f12f5184091a1611880d8a2f25fa"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_04/mesh.glb",
+      "size": 1562484,
+      "offset": 511648095,
+      "sha256": "84e399a3591593dc0b880509bb2aa6abfc271247ea4c212436e4666c5e8384e1"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_05/.assetforge-materials.json",
+      "size": 1047,
+      "offset": 513210579,
+      "sha256": "6cfcefa55a9bc0193325cd87bb6eb60aadbc4106a421a8671afd3118ae2a84bf"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_05/.assetforge-model.json",
+      "size": 1026,
+      "offset": 513211626,
+      "sha256": "2120e3f2d06497a4e4346efc04431a79b5ec6f31fc298b8a26db6efdeea4acbe"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_05/.assetforge-ue-import.json",
+      "size": 1033,
+      "offset": 513212652,
+      "sha256": "8c9b23d20c3343cddd2d74828c954ad69f7681f45c444b709ddfe013dff65e7f"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_05/mesh.glb",
+      "size": 1716076,
+      "offset": 513213685,
+      "sha256": "e54e64699767c52f12f46d399ef127dd5e27ab99ae3d2dd20b4387ce2dd9ce98"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_06/.assetforge-materials.json",
+      "size": 2919,
+      "offset": 514929761,
+      "sha256": "9bd75c80a9c40e2e092994470a75752751b99dc9d0d23daa477ae4adbd219ff9"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_06/.assetforge-model.json",
+      "size": 1174,
+      "offset": 514932680,
+      "sha256": "2733fa1b3dfd1a6d5fc40b6658b0e2ebc1b2d6faf72a189bc7fea76bf5783452"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_06/.assetforge-ue-import.json",
+      "size": 1034,
+      "offset": 514933854,
+      "sha256": "b9fb64f522d59685c6ecb29b27719e1207ba2f19783d6a108481fa1dde993461"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_06/mesh.glb",
+      "size": 5587812,
+      "offset": 514934888,
+      "sha256": "71ef8df302d444a89f72d6fa050ace7d02df5caa1f38ebe49fcca2f94f4a90c7"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_07/.assetforge-materials.json",
+      "size": 1983,
+      "offset": 520522700,
+      "sha256": "bc8bd3158f9ebed8338e507a56421becbdc5e673dcdb95114ad7a097f958d448"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_07/.assetforge-model.json",
+      "size": 1100,
+      "offset": 520524683,
+      "sha256": "d52c0d2d4b15c6a6e1ee2c4280d6e7b514066d1bc4248f6e8598161921047ff4"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_07/.assetforge-ue-import.json",
+      "size": 1034,
+      "offset": 520525783,
+      "sha256": "98ba87c000bcdcb8c61d8da1782254bdfcce057223cd1f00b0b6797834efd55c"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_07/mesh.glb",
+      "size": 3608200,
+      "offset": 520526817,
+      "sha256": "ac602732f9996c71ae8cc8505884b6aed72d2ee0d0ab4b7ac42d43fba68108c0"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_08/.assetforge-materials.json",
+      "size": 1047,
+      "offset": 524135017,
+      "sha256": "9a59c1dfad119469c583513b2bb144d912dc73f63f122a80665fee93de5be159"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_08/.assetforge-model.json",
+      "size": 1026,
+      "offset": 524136064,
+      "sha256": "6eb2c0eea5eef41902ca8c02f3e47cadfe76d10622a893e1bf18daa2205b2256"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_08/.assetforge-ue-import.json",
+      "size": 1034,
+      "offset": 524137090,
+      "sha256": "980e02992c45a053a18c860d47dcf1bdbc2ad505eb6f7169a63ad46008e8de71"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_08/mesh.glb",
+      "size": 2050556,
+      "offset": 524138124,
+      "sha256": "dcff7b4de12a252f026eafb3331ff8dd1e9236519c1ad2185ae9d9b40ea2c217"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_09/.assetforge-materials.json",
+      "size": 3855,
+      "offset": 526188680,
+      "sha256": "cdb25d03b7fd50835a0fb85f762772fb220f79bdba7e93c18255cacb75277ba8"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_09/.assetforge-model.json",
+      "size": 1248,
+      "offset": 526192535,
+      "sha256": "30a2d47ed43df54564ece931d5f5de558ba15f04542f3e43c1c44f53e705efec"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_09/.assetforge-ue-import.json",
+      "size": 1034,
+      "offset": 526193783,
+      "sha256": "336fd2628bafa92d096fff5aa0dcef192c241a863ada4fd5ee6e3025211099e5"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_09/mesh.glb",
+      "size": 5981788,
+      "offset": 526194817,
+      "sha256": "ed7ce589d851eb658a3eea8668480005201cba09babf2bc14d86b8bd5cb0e46a"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_10/.assetforge-materials.json",
+      "size": 1983,
+      "offset": 532176605,
+      "sha256": "d4f7e47ece52929f9029415b2c93a2e2439f0931f34eb828f3808819a25b0301"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_10/.assetforge-model.json",
+      "size": 1100,
+      "offset": 532178588,
+      "sha256": "73a9ac577573d477b7ac7dc518ff9fb7d3496895dd0fc6998109d399e63dda6d"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_10/.assetforge-ue-import.json",
+      "size": 1034,
+      "offset": 532179688,
+      "sha256": "4ae1374b63d23e2d7e3fc7ee36c1c8f7e970ae446113087d0fbdd864804aadd1"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_10/mesh.glb",
+      "size": 3054624,
+      "offset": 532180722,
+      "sha256": "78d2261d09dbb81478803f39933610bea0fc34a7e63ff67f7ec31a02dee60e55"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_11/.assetforge-materials.json",
+      "size": 1983,
+      "offset": 535235346,
+      "sha256": "0b31e224b85d26dcb321c2f35314a0489db6cd437232d2892561343b62fb5b95"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_11/.assetforge-model.json",
+      "size": 1100,
+      "offset": 535237329,
+      "sha256": "ff45b830c39dfb748293c8c1641bdd70a6346b8b1a6301c6697ea07daebd7ead"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_11/.assetforge-ue-import.json",
+      "size": 1034,
+      "offset": 535238429,
+      "sha256": "d4e1a09c24fcf9965046677f12f7d54053eba7efe068f6d88c1618c2fc1bf433"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_11/mesh.glb",
+      "size": 3312864,
+      "offset": 535239463,
+      "sha256": "224ab022e8a617ddc5b96db25bb9450516a2cdc0539069fe27d8e1e1cbfef0ce"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_12/.assetforge-materials.json",
+      "size": 1983,
+      "offset": 538552327,
+      "sha256": "567f72606bb022dfa14d2119082a4d4ed9e923689af852e124dac912d40ff701"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_12/.assetforge-model.json",
+      "size": 1100,
+      "offset": 538554310,
+      "sha256": "9b43d44ca882c789133577354f188fb71be5eb1f72e5ff105d3f5ed5dfda922f"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_12/.assetforge-ue-import.json",
+      "size": 1034,
+      "offset": 538555410,
+      "sha256": "0f59d5516559811e7b52eeb3f465893eda3b5efa689d22edac27c225095ce822"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_12/mesh.glb",
+      "size": 4512032,
+      "offset": 538556444,
+      "sha256": "5e555a66bff322fb0be00a7eb0632ade424f1e84ab3f9be48d78174ff54a0b31"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_13/.assetforge-materials.json",
+      "size": 1983,
+      "offset": 543068476,
+      "sha256": "90ee65bdb2df34c004e968b0c2fd4491353298ceca01684c83580aa1f33bb9a5"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_13/.assetforge-model.json",
+      "size": 1100,
+      "offset": 543070459,
+      "sha256": "3475c4ada8efee032e2a16c8b67681cc1ede58707d71c2b5ab5c314fba636084"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_13/.assetforge-ue-import.json",
+      "size": 1034,
+      "offset": 543071559,
+      "sha256": "aff45f43842de44547c65b380aeb304fedc0e2f3d44e7668691524238f9ed09f"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_13/mesh.glb",
+      "size": 4039496,
+      "offset": 543072593,
+      "sha256": "112ff303fa72df52361fe2e39bb99e5cd2c45d6abd55f8e641202e4a48c0f780"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_14/.assetforge-materials.json",
+      "size": 3855,
+      "offset": 547112089,
+      "sha256": "09b2df18c238e542b14d7cea16d1bb09f07c032e3d3d4f08e2237cdca64295ab"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_14/.assetforge-model.json",
+      "size": 1248,
+      "offset": 547115944,
+      "sha256": "29fec2e32725a7b0b8bbe4c3b621c7f76f79ddf375b9b59b505f6c9095c68b87"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_14/.assetforge-ue-import.json",
+      "size": 1034,
+      "offset": 547117192,
+      "sha256": "f4cc33dc57689cb277bb2a3b4a71350fba7440bc6498a9359ce672a14f79a6ce"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_14/mesh.glb",
+      "size": 6349388,
+      "offset": 547118226,
+      "sha256": "3f5f2e094b00e715ac4e2475c6f05bc899660e3b79984a5b4a1cd5ff3880fc59"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_15/.assetforge-materials.json",
+      "size": 2919,
+      "offset": 553467614,
+      "sha256": "665fd01102384e642e085a9637d887b7aa7a23d9510d081f510878597a20a171"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_15/.assetforge-model.json",
+      "size": 1174,
+      "offset": 553470533,
+      "sha256": "175a7b89a388d834157d0bfdb73587b25d671590dea476e25ba1a633f3a863d5"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_15/.assetforge-ue-import.json",
+      "size": 1034,
+      "offset": 553471707,
+      "sha256": "b8baaa6a813f8c0d88c90705340432a8d947af0000414a7b6e230c8acaaffbfc"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_15/mesh.glb",
+      "size": 4722340,
+      "offset": 553472741,
+      "sha256": "7dd9beeeb89eeaa8e82dd9e8e176e5d8159a6d89ad8d7160a1029a8c3eb9c029"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_16/.assetforge-materials.json",
+      "size": 2919,
+      "offset": 558195081,
+      "sha256": "8b70f4d57c902824b220029e586353324007333afb4947c3b48cdc06c80ca60b"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_16/.assetforge-model.json",
+      "size": 1174,
+      "offset": 558198000,
+      "sha256": "e0d75b2a669e9ecc1d1279ac01ea93fb23150bb940e4947def77d54fd205c8df"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_16/.assetforge-ue-import.json",
+      "size": 1034,
+      "offset": 558199174,
+      "sha256": "ef02265c9576edb1fe88649905e0bdbfc0ae4901f0a5f63bf254aca6c749c6ef"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_16/mesh.glb",
+      "size": 5556836,
+      "offset": 558200208,
+      "sha256": "62aab5f97654c03b8dc16915ed99bd63ebc5e92f81a62b6e3dd86caec0651c2c"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_17/.assetforge-materials.json",
+      "size": 3855,
+      "offset": 563757044,
+      "sha256": "bf70d762e34c854e3a5e30ed95430d92edb0c72e5959b404ac0d2b2d47117149"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_17/.assetforge-model.json",
+      "size": 1248,
+      "offset": 563760899,
+      "sha256": "76e14da35e48f682068399ebdbb4b6debe3ae9b6b07f3ace5f699e47502d0cd6"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_17/.assetforge-ue-import.json",
+      "size": 1034,
+      "offset": 563762147,
+      "sha256": "ae6c0b37f73cecd418f6b211dad6b20ff022ea34f8d460652d9dc62bbe8970ca"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_17/mesh.glb",
+      "size": 6520376,
+      "offset": 563763181,
+      "sha256": "33fe60dfd7c9e36af55de51d336ec27fbb9abc164bbfc6ceb7b3fd3da2556a98"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_18/.assetforge-materials.json",
+      "size": 4791,
+      "offset": 570283557,
+      "sha256": "118491d5de950e45c0dd8770ee85707e0ab886bdb6cd5a1d6adb0064f827d62a"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_18/.assetforge-model.json",
+      "size": 1322,
+      "offset": 570288348,
+      "sha256": "e143fc7033dfb4b476047666e9b424dd88bc37f339db7676db0900331a15a9d2"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_18/.assetforge-ue-import.json",
+      "size": 1034,
+      "offset": 570289670,
+      "sha256": "67360a6d52e17d43b5bb878d8c0245baf258bcc29814ae7e4b53083744361100"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_18/mesh.glb",
+      "size": 8033620,
+      "offset": 570290704,
+      "sha256": "e0781981de3e798c01352ca52c58f5af5eb7ef1daed3e364320c6a351b37c472"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_19/.assetforge-materials.json",
+      "size": 2919,
+      "offset": 578324324,
+      "sha256": "c644f23c2028dcf0f180b0293de93a29704ee435d698e9c702f8163e932d2df0"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_19/.assetforge-model.json",
+      "size": 1174,
+      "offset": 578327243,
+      "sha256": "739fc4a144bcb74d3c99d1ec8859165f538fbfe23efa742c9d7c6ce90edaef07"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_19/.assetforge-ue-import.json",
+      "size": 1034,
+      "offset": 578328417,
+      "sha256": "82bc072d685ae60cf0a1451b8dccb466f900de171478079e80a3a216e9fcea16"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_19/mesh.glb",
+      "size": 5318908,
+      "offset": 578329451,
+      "sha256": "c3327286ac3a281527394dd1fca814939d1cec214a8633e0db2370ea5f5aa3eb"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_20/.assetforge-materials.json",
+      "size": 3855,
+      "offset": 583648359,
+      "sha256": "c10f45b103ddf046da08409d63782bbc9fa130cd8216bba0da24d440a9f8c177"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_20/.assetforge-model.json",
+      "size": 1248,
+      "offset": 583652214,
+      "sha256": "6a2358e4054b97ed3e440a8932e84ef62b1c20f4479ea7a1f35ca61a881ef31c"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_20/.assetforge-ue-import.json",
+      "size": 1034,
+      "offset": 583653462,
+      "sha256": "21edb3efad0cac280a873cb627f65cc01645e67618ed54a451fa5d2da592ea1b"
+    },
+    {
+      "path": "imports/模型/SM_VM_Cliff_Pack_20/mesh.glb",
+      "size": 7001696,
+      "offset": 583654496,
+      "sha256": "77c74056bb89480c56c55209d9c1555b39041d70c13a048816aa228e493c35f0"
+    }
+  ],
+  "chunks": [
+    {
+      "sha256": "2c34a55767d2ce593cd6de147a9d7611b070f79e5b736ade98679664121031ef",
+      "size": 67108864,
+      "offset": 0,
+      "release": "snapshot-snap-20261228151545-c0ae5058",
+      "assetId": 959219208
+    },
+    {
+      "sha256": "ba45b245dbcf5e0990c2250529404728722d4a8e1be7563d40508685227f1c84",
+      "size": 67108864,
+      "offset": 67108864,
+      "release": "snapshot-snap-20261228151545-c0ae5058",
+      "assetId": 959221255
+    },
+    {
+      "sha256": "66aeecc7187b19b420585f10810d4e54ea3ddb19eebb5e27cd81fafd85d78e16",
+      "size": 67108864,
+      "offset": 134217728,
+      "release": "snapshot-snap-20261228151545-c0ae5058",
+      "assetId": 959222725
+    },
+    {
+      "sha256": "fdd2256ccc27dbdfc0e46d4da928bf47fc6ac38cd024a5215b8eafd75c0e6237",
+      "size": 67108864,
+      "offset": 201326592,
+      "release": "snapshot-snap-20261228151545-c0ae5058",
+      "assetId": 959223349
+    },
+    {
+      "sha256": "b8e0e7aa2649d0ec3aa99daf1591a255d565c79451c0086a5bf952ca4ecbed52",
+      "size": 67108864,
+      "offset": 268435456,
+      "release": "snapshot-snap-20261228151545-c0ae5058",
+      "assetId": 959224782
+    },
+    {
+      "sha256": "c6226461b21900063767da9f1df16168fbfb14e96809cc0e1369f29e42cfd76a",
+      "size": 67108864,
+      "offset": 335544320,
+      "release": "snapshot-snap-20261228151545-c0ae5058",
+      "assetId": 959225492
+    },
+    {
+      "sha256": "186c317b03594ccdd52ecd389968d8b80919424b37a0aea2ea411227b93206ea",
+      "size": 67108864,
+      "offset": 402653184,
+      "release": "snapshot-snap-20261228151545-c0ae5058",
+      "assetId": 959226221
+    },
+    {
+      "sha256": "fcbb026e0155b99107bfdfaf4787029004e7deaac2532f594b6ba0d9f7939ef3",
+      "size": 67108864,
+      "offset": 469762048,
+      "release": "snapshot-snap-20261228151545-c0ae5058",
+      "assetId": 959227746
+    },
+    {
+      "sha256": "55209771f296d2f9d5e0f24f8572a7dd9c582b3f5a355b52d4bf2e3cd3cae23b",
+      "size": 53785280,
+      "offset": 536870912,
+      "release": "snapshot-snap-20261228151545-c0ae5058",
+      "assetId": 959228549
+    }
+  ],
+  "db": {
+    "assets": 20,
+    "categories": 9,
+    "modelPackages": 20,
+    "materialSlots": 49,
+    "userVersion": 13,
+    "placeholders": {
+      "raw": "@@AF_ROOT_RAW@@",
+      "json": "@@AF_ROOT_JSON@@",
+      "forward": "@@AF_ROOT_FWD@@"
+    }
+  },
+  "includedRoots": [
+    "imports",
+    ".assetforge/model-materials",
+    ".assetforge/thumbs",
+    ".assetforge/preview"
+  ],
+  "excluded": [
+    "exports",
+    ".assetforge/handoffs",
+    ".assetforge/trash",
+    ".assetforge/imports-staging",
+    ".assetforge/ue-import-cache",
+    ".assetforge/ue-import-tmp",
+    ".assetforge/backup",
+    ".assetforge/index.db-wal",
+    ".assetforge/index.db-shm"
+  ],
+  "stats": {
+    "files": 137,
+    "chunks": 9,
+    "uniqueChunks": 9,
+    "totalBytes": 590656192
+  },
+  "repo": "TiSenT001/assetforge-team-library",
+  "branch": "main",
+  "publishedAt": "2026-12-28T15:21:41.424Z"
+}
