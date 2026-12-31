@@ -2,10 +2,10 @@
 
 AssetForge 团队共享素材库的远端存储：**Git Releases 存分块 + Git 仓库存按实体 catalog**。
 
-- 当前内容：20 个模型资产（20 assets / 20 packages / 49 material slots）
-- catalog：`catalog/library.json`、`catalog/assets/<uuid>.json`
-- 块索引：`chunks/<sha256>.json`（111）
-- 块数据：Release `team-library-chunks` 下的 `<sha256>.bin`（111 个资产；单文件 64 MiB 内容寻址块）
+- 当前内容：225 个资产实体（192 个模型 + 33 个贴图套件）/ 15 个自定子分类（模型、贴图套件、材质资产等子分类）/ 0 个自定义顶层分类
+- catalog：`catalog/library.json`、`catalog/assets/<uuid>.json`、`catalog/collections/<uuid>.json`
+- 块索引：`chunks/<sha256>.json`（684；其中 664 个被当前资产引用，20 个为历史未引用块，待 GC）
+- 块数据：Release `team-library-chunks` 下的 `<sha256>.bin`（684 个资产；单文件 64 MiB 内容寻址块）
 - 分支：`main`（正式库；`team-e2e` 测试分支与 PoC snapshot 已清理）
 
 ## 团队使用
@@ -19,7 +19,7 @@ AssetForge 团队共享素材库的远端存储：**Git Releases 存分块 + Git
 
 ## 同步语义
 
-- 共享：模型资产、自定义顶层分类、集合、标签、资产分类归属、集合成员关系、删除墓碑。
+- 共享：模型与贴图套件资产、自定义顶层分类（当前 0 个）、自定子分类、标签、资产分类归属、子分类成员关系、删除墓碑。
 - 仅本地：收藏、内置/预置分类、缩略图（本地重建）、外部库根、手交/回收/导出/预览包。
 - 同资产双方都修改：远端保留原件；本地版本发布为冲突副本（新 UUID、`conflictOf`、名称 ` (冲突副本)`、模型包目录 `<原包>__conflict_<uuid8>`，两套文件都保留）。
 - 远端墓碑 vs 本地修改：本地版本保存为冲突副本；本地删除 vs 远端修改：远端版本恢复并告警。
@@ -29,7 +29,7 @@ AssetForge 团队共享素材库的远端存储：**Git Releases 存分块 + Git
 
 - 公开仓库中的 catalog 与块对所有人可见；不要放不可公开的内容。
 - 未启用加密模式前，素材元数据与文件内容以明文（分块）存储。加密上传（可选）设计见团队知识库设计文档；启用后仓库仅存密文，口令由团队线下共享，丢失不可恢复。
-- 仅 `kind=model` 为当前已启用的同步形态；贴图套件/材质资产/单张贴图/其他与全形态、几十 GB 打包、加密模式在 Phase 3 实施中。
+- 当前已启用的资产形态：`model`（192）与 `material_set`（33）；材质资产/单张贴图/其他形态、几十 GB 级打包与加密模式尚未启用（本分支保持明文公开）。
 - 单实体 JSON 受 GitHub Contents API ~1 MB 内联限制；匿名 60 请求/小时、认证 5000 请求/小时。
 - 本仓库不存放任何 Token、口令或密钥；`catalog/`、`chunks/`、Release 块是全部远端数据。
 
