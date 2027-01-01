@@ -4,8 +4,8 @@ AssetForge 团队共享素材库的远端存储：**Git Releases 存分块 + Git
 
 - 当前内容：225 个资产实体（192 个模型 + 33 个贴图套件）/ 15 个自定子分类（模型、贴图套件、材质资产等子分类）/ 0 个自定义顶层分类
 - catalog：`catalog/library.json`、`catalog/assets/<uuid>.json`、`catalog/collections/<uuid>.json`
-- 块索引：`chunks/<sha256>.json`（684；其中 664 个被当前资产引用，20 个为历史未引用块，待 GC）
-- 块数据：Release `team-library-chunks` 下的 `<sha256>.bin`（684 个资产；单文件 64 MiB 内容寻址块）
+- 块索引：`chunks/<sha256>.json`（664；全部被当前 225 个资产引用；2027-01-02 GC 已回收 20 个历史未引用索引）
+- 块数据：Release `team-library-chunks` 下的 `<sha256>.bin`（664 个资产；单文件 64 MiB 内容寻址块；GC 同时回收 20 个未引用资产，共 84,181,209 B）
 - 分支：`main`（正式库；`team-e2e` 测试分支与 PoC snapshot 已清理）
 
 ## 团队使用
